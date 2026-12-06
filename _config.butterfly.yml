@@ -1,0 +1,168 @@
+# 只覆盖需要调整的项目，其余沿用 Butterfly 默认设置。
+# 图片、头像、简介与菜单都可以在这里替换。
+nav:
+  logo: /img/github-avatar.jpg
+  display_title: true
+  fixed: true
+
+menu:
+  首页: / || fas fa-home
+  归档: /archives/ || fas fa-archive
+  标签: /tags/ || fas fa-tags
+  分类: /categories/ || fas fa-folder-open
+  友链: /link/ || fas fa-link
+  关于: /about/ || fas fa-user
+
+social:
+  fab fa-github: "https://github.com/Sad-qwq || GitHub · Sad-qwq || '#425f83'"
+  fas fa-code: "https://codeforces.com/profile/Yandere || Codeforces · Yandere || '#527da8'"
+  fas fa-music: "https://music.163.com/#/user/home?id=1401532682 || 网易云音乐 || '#c94c56'"
+  fab fa-bilibili: "https://space.bilibili.com/171802527 || 哔哩哔哩 || '#bf4f79'"
+  fas fa-envelope: "mailto:sadbo12005@outlook.com || 电子邮箱 || '#527da8'"
+
+favicon: /img/github-avatar.jpg
+avatar:
+  img: /img/github-avatar.jpg
+  effect: false
+
+disable_top_img: true
+default_top_img: /img/background-1.webp
+index_img: false
+background: /img/background-1.webp
+footer_img: false
+index_top_img_height: 62vh
+index_layout: 3
+
+subtitle:
+  enable: false
+  effect: false
+  source: false
+  sub:
+    - 把日常，写成一片蓝。
+
+cover:
+  index_enable: true
+  aside_enable: true
+  archives_enable: true
+  default_cover:
+    - /img/cover-coast.webp
+
+index_post_content:
+  method: 2
+  length: 110
+
+post_meta:
+  page:
+    date_type: created
+    date_format: date
+    categories: true
+    tags: false
+    label: false
+
+aside:
+  enable: true
+  hide: false
+  button: true
+  mobile: true
+  position: right
+  card_author:
+    enable: true
+    description: 在这里，收藏知识、灵感和日常。
+    button:
+      enable: true
+      icon: fab fa-github
+      text: 在 GitHub 找到我
+      link: https://github.com/Sad-qwq
+  card_announcement:
+    enable: true
+    content: 欢迎来到我的博客~
+  card_recent_post:
+    enable: true
+    limit: 3
+  card_categories:
+    enable: true
+    limit: 6
+  card_tags:
+    enable: true
+    limit: 20
+    color: false
+    orderby: name
+  card_archives:
+    enable: false
+  card_webinfo:
+    enable: false
+
+footer:
+  owner:
+    enable: true
+    since: 2026
+  copyright:
+    enable: false
+    version: false
+  custom_text: ''
+
+code_blocks:
+  theme: light
+  macStyle: true
+  copy: true
+  language: true
+  height_limit: 360
+
+toc:
+  post: true
+  page: false
+  number: true
+  expand: false
+
+darkmode:
+  enable: true
+  button: true
+  autoChangeMode: false
+display_mode: light
+readmode: true
+
+search:
+  use: local_search
+  placeholder: 搜索文章
+  local_search:
+    preload: true
+    top_n_per_article: 2
+    unescape: false
+
+# 先以纯静态博客启动，评论和访问统计可按需接入。
+comments:
+  use:
+share:
+  use:
+busuanzi:
+  site_uv: false
+  site_pv: false
+  page_pv: false
+post_copyright:
+  enable: false
+
+theme_color:
+  enable: true
+  main: '#527da8'
+  paginator: '#527da8'
+  button_hover: '#385e85'
+  text_selection: '#b6d3e8'
+  link_color: '#4776a4'
+  meta_color: '#747e8a'
+  hr_color: '#d2e0ec'
+
+font:
+  global_font_size: 16px
+  code_font_size: 14px
+  font_family: '"Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif'
+
+rounded_corners_ui: true
+enter_transitions: false
+mask:
+  header: true
+  footer: false
+
+inject:
+  head:
+    - '<script src="/js/random-background.js"></script>'
+    - '<link rel="stylesheet" href="/css/cyanotype.css">'

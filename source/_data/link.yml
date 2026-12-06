@@ -1,0 +1,16 @@
+- class_name: 博客工具
+  class_desc: 框架、主题与代码托管的官方入口
+  flink_style: flex
+  link_list:
+    - name: Hexo
+      link: https://hexo.io/zh-cn/
+      avatar: /img/dusk-cover.webp
+      descr: 静态博客框架与使用文档
+    - name: Butterfly
+      link: https://butterfly.js.org/
+      avatar: /img/dusk-cover.webp
+      descr: 主题配置与功能说明
+    - name: GitHub
+      link: https://github.com/
+      avatar: /img/dusk-cover.webp
+      descr: 保存代码、协作与发布博客
