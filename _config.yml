@@ -1,4 +1,3 @@
-# 网站信息
 title: Cyanotype
 subtitle: 把日常，写成一片蓝。
 description: 记录学习、灵感与生活，在文字里收藏微小的光。
@@ -8,25 +7,21 @@ keywords:
 author: Cyanotype
 language: zh-CN
 timezone: Asia/Shanghai
-
-# GitHub Pages：使用个人站点仓库 Sad-qwq.github.io
 url: https://sad-qwq.github.io
 root: /
 permalink: posts/:title/
 pretty_urls:
   trailing_index: false
   trailing_html: false
-
 source_dir: source
 public_dir: public
 tag_dir: tags
 archive_dir: archives
 category_dir: categories
 code_dir: downloads/code
-i18n_dir: :lang
+i18n_dir: ':lang'
 skip_render: []
-
-new_post_name: :title.md
+new_post_name: ':title.md'
 default_layout: post
 titlecase: false
 external_link:
@@ -49,11 +44,10 @@ prismjs:
   preprocess: true
   line_number: true
   tab_replace: ''
-
 index_generator:
   path: ''
   per_page: 6
-  order_by: -date
+  order_by: '-date'
 default_category: 随笔
 category_map: {}
 tag_map: {}
@@ -65,13 +59,14 @@ pagination_dir: page
 include: []
 exclude: []
 ignore: []
-
 theme: butterfly
-
 search:
   path: search.xml
   field: post
   content: true
   format: html
-
-deploy: {}
+deploy:
+  type: git
+  repo: https://github.com/https://github.com/Sad-qwq/Sad-qwq.github.io.git
+  branch: main
+  message: 'Site updated: {{ now("YYYY-MM-DD HH:mm:ss") }}'

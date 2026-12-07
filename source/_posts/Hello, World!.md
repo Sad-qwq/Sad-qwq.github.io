@@ -1,5 +1,5 @@
 ---
-title: 从这里，开始记录（示例）
+title: Hello, World!
 tags:
   - 开始
   - 随笔
